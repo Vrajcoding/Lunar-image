@@ -42,9 +42,7 @@ env.bak/
 venv.bak/
 
 # Environment Variables
-.env
 !/.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -62,7 +60,6 @@ ehthumbs.db
 Thumbs.db
 
 # IDEs / Editors
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -83,3 +80,4 @@ ml-service/data/
 ml-service/data_test/
 ml-service/data_local/
 ml-service/test_data/
+config.bat
